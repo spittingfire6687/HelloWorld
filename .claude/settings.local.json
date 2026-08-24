@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(sqlcmd -S 10.0.0.52 -U sa -P Sylvamcl1 -d SP100 -Q \"SELECT COLUMN_NAME, DATA_TYPE, CHARACTER_MAXIMUM_LENGTH FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME = 'SP100_ALL CONSUMER_IN_EST_DATA' ORDER BY ORDINAL_POSITION\" -W)",
+      "PowerShell(python -c \"import pyodbc; print\\('\\\\n'.join\\([d for d in pyodbc.drivers\\(\\) if 'SQL' in d]\\)\\)\")",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "PowerShell(echo '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{},\"clientInfo\":{\"name\":\"test\",\"version\":\"1.0\"}}}')",
+      "PowerShell(& \"C:\\\\Users\\\\smcleod\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python314\\\\python.exe\" \"E:\\\\HelloWorld\\\\mcp_sql_server.py\" 2>&1)"
+    ]
+  },
+  "enableAllProjectMcpServers": true
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sp100-db": {
+      "command": "C:\\Users\\smcleod\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "args": ["E:\\HelloWorld\\mcp_sql_server.py"]
+    }
+  }
+}
